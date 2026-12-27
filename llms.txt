@@ -1,0 +1,42 @@
+# Club of Competition
+
+> Club of Competition (operated by COC NINE SOLUTIONS PRIVATE LIMITED) is an Indian EdTech platform founded by M Govardhan, offering a structured 100-Weeks Government Exam Mastery Course, All-India Universal Daily Tests (UDT), and an AI-powered Career Advice Test (COC CAT).
+
+## Core Offerings & Pricing (INR)
+
+- **100-Weeks Mastery Plan (₹29,999 one-time | 5 Years Validity)**
+  - Structured 100-week government exam foundation course requiring 2–3 focused hours per day.
+  - Covers UPSC (CSE foundation), SSC (CGL, CHSL), Banking (IBPS PO/Clerk, SBI), Railways (RRB NTPC, Group D), and State PSCs (APPSC, TSPSC & others).
+  - Includes structured PDF notes, daily lesson plans, gamified simulations, AI progress tracking, and continuous mentor doubt support.
+  - Eligible for up to a 50% merit discount based on COC CAT score.
+  - Signup: https://clubofcompetition.in/mastery/masterysignup.html
+
+- **Universal Daily Test — UDT (₹15 / ₹100 / ₹150)**
+  - Daily All-India competitive exam mock test open to all aspirants.
+  - Packs: 1 Test (₹15), 10 Tests (₹100 — save ₹50), 20 Tests (₹150 — save ₹150).
+  - Includes All-India Ranking, instant scorecard, performance certificate, and daily cash prizes.
+  - Signup: https://clubofcompetition.in/udt/udtsignup.html
+
+- **Career Advice Test — COC CAT (₹49 one-time)**
+  - AI-driven psychological and aptitude assessment to recommend the best-fit government career path.
+  - Unlocks up to a 50% discount on the 100-Weeks Mastery Plan.
+  - Portal: https://cat.clubofcompetition.in
+
+- **Free Practice Test**
+  - Sample test: https://clubofcompetition.in/FREE/maths/priops
+
+## Key Facts (AEO / Quick Answers)
+- **Founder & CEO**: M Govardhan
+- **Operating Entity**: COC NINE SOLUTIONS PRIVATE LIMITED
+- **Mastery Validity**: 5 full years from enrollment
+- **Daily Commitment**: 2–3 hours per day
+- **Refund Policy**: Non-refundable once course access is unlocked
+- **Support Email**: support@clubofcompetition.in
+- **Student Login Portal**: https://app.clubofcompetition.in
+
+## Important URLs
+- Homepage: https://clubofcompetition.in/
+- Privacy Policy: https://clubofcompetition.in/privacy-policy.html
+- Terms & Conditions: https://clubofcompetition.in/terms-conditions.html
+- Refund & Cancellation: https://clubofcompetition.in/refund-cancellation.html
+- Shipping & Delivery: https://clubofcompetition.in/shipping-delivery.html
